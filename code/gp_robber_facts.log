@@ -1,0 +1,20 @@
+GP(3k,k)  F1 v_{±1} not in N[v_0]                       k >= 2
+GP(3k,k)  F2 N[u_-1] ∩ N[u_1] = {u_0}                   k >= 2
+GP(3k,k)  F3 u_1,u_-1,u_-2,v_-1 not in A_0              k >= 3
+GP(3k,k)  F4 u_e (|e|<=1) not in N[v_k] ∪ N[v_-k]       k >= 2
+GP(3k,k)  F5(3k) N[T] − N[v_0] = A_0                    k >= 2
+GP(3k,k)  F6(3k) N[v_k] ∩ N[v_-k] = T                   k >= 2
+GP(3k,k)  F7 u_e (|e|<=1) not in B_{±k}                 k >= 4
+GP(3k,k)  F8 u_e in A_{±k} iff (3k and e=0)             k >= 2
+GP(3k,k)  F9(3k) B_k ∩ B_-k = ∅                         k >= 5
+GP(3k,k)  F10(3k) u_k not in B_-k, u_-k not in B_k      k >= 3
+GP(3k,k)  F11 placement: n > 6                          k >= 3
+GP(4k,k)  F1 v_{±1} not in N[v_0]                       k >= 2
+GP(4k,k)  F2 N[u_-1] ∩ N[u_1] = {u_0}                   k >= 2
+GP(4k,k)  F3 u_1,u_-1,u_-2,v_-1 not in A_0              k >= 2
+GP(4k,k)  F4 u_e (|e|<=1) not in N[v_k] ∪ N[v_-k]       k >= 2
+GP(4k,k)  F5(4k) N[w] − N[v_0] = A_0                    k >= 2
+GP(4k,k)  F6(4k) N[v_k] ∩ N[v_-k] = {v_0, w}            k >= 2
+GP(4k,k)  F7 u_e (|e|<=1) not in B_{±k}                 k >= 4
+GP(4k,k)  F8 u_e in A_{±k} iff (3k and e=0)             k >= 2
+GP(4k,k)  F11 placement: n > 6                          k >= 2

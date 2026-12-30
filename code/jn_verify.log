@@ -1,0 +1,28 @@
+=== jn_verify.py jn 41  (2026-11-01 11:38) ===
+sanity C_3: 1 cops win? True (expected True) OK, capture time 1
+sanity C_5: 1 cops win? False (expected False) OK
+sanity C_5: 2 cops win? True (expected True) OK, capture time 1
+sanity Petersen (Kneser K(5,2)): 2 cops win? False (expected False) OK
+sanity Petersen (Kneser K(5,2)): 3 cops win? True (expected True) OK, capture time 1
+sanity Dodecahedron GP(10,2): 2 cops win? False (expected False) OK
+sanity Dodecahedron GP(10,2): 3 cops win? True (expected True) OK, capture time 3
+J_3 (12 vertices, girth 3): 2 cops win? True (capture time 4); 3 cops win? True; 3-cop capture time: 1  [0s]
+J_5 (20 vertices, girth 5): 2 cops win? False; 3 cops win? True; 3-cop capture time: 2  [0s]
+J_7 (28 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 3  [0s]
+J_9 (36 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 4  [0s]
+J_11 (44 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 5  [0s]
+J_13 (52 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 6  [0s]
+J_15 (60 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 7  [1s]
+J_17 (68 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 8  [1s]
+J_19 (76 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 8  [3s]
+J_21 (84 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 9  [4s]
+J_23 (92 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 10  [8s]
+J_25 (100 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 11  [13s]
+J_27 (108 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 11  [15s]
+J_29 (116 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 13  [24s]
+J_31 (124 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 13  [25s]
+J_33 (132 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 14  [39s]
+J_35 (140 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 15  [52s]
+J_37 (148 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 16  [66s]
+J_39 (156 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 16  [95s]
+J_41 (164 vertices, girth 6): 2 cops win? False; 3 cops win? True; 3-cop capture time: 18  [152s]

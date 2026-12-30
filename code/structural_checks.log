@@ -1,0 +1,22 @@
+J_3: |V|=12 degrees={3} girth=3 diameter=3
+J_5: |V|=20 degrees={3} girth=5 diameter=4
+J_7: |V|=28 degrees={3} girth=6 diameter=5
+J_9: |V|=36 degrees={3} girth=6 diameter=6
+J_11: |V|=44 degrees={3} girth=6 diameter=7
+J_13: |V|=52 degrees={3} girth=6 diameter=8
+J_15: |V|=60 degrees={3} girth=6 diameter=9
+J_17: |V|=68 degrees={3} girth=6 diameter=10
+J_19: |V|=76 degrees={3} girth=6 diameter=11
+J_21: |V|=84 degrees={3} girth=6 diameter=12
+J_23: |V|=92 degrees={3} girth=6 diameter=13
+J_25: |V|=100 degrees={3} girth=6 diameter=14
+J_27: |V|=108 degrees={3} girth=6 diameter=15
+J_29: |V|=116 degrees={3} girth=6 diameter=16
+J_31: |V|=124 degrees={3} girth=6 diameter=17
+J_33: |V|=132 degrees={3} girth=6 diameter=18
+J_35: |V|=140 degrees={3} girth=6 diameter=19
+J_37: |V|=148 degrees={3} girth=6 diameter=20
+J_39: |V|=156 degrees={3} girth=6 diameter=21
+J_41: |V|=164 degrees={3} girth=6 diameter=22
+J_3: 1 cop wins? False  2 cops win? True
+J_5: 2 cops win? False

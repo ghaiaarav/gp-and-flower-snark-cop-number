@@ -1,0 +1,158 @@
+--- GP(12,4): 2 cops win? False
+  robber u0: safe cop pairs 210/300; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 190/300; non-adjacent but cop-win pairs: 20
+     dists [2, 2]  cops u+1 u+4
+     dists [2, 2]  cops u+1 u-4
+     dists [2, 2]  cops u+4 u-1
+     dists [2, 2]  cops u-4 u-1
+     dists [2, 3]  cops u+1 u+5
+     dists [2, 3]  cops u+1 u-5
+     dists [2, 3]  cops u+2 u+4
+     dists [2, 3]  cops u+2 u-4
+     dists [2, 3]  cops u+4 u-2
+     dists [2, 3]  cops u+4 v+1
+     dists [2, 3]  cops u+4 v-1
+     dists [2, 3]  cops u+5 u-1
+     dists [2, 3]  cops u-4 u-2
+     dists [2, 3]  cops u-4 v+1
+     dists [2, 3]  cops u-4 v-1
+     dists [2, 3]  cops u-5 u-1
+     dists [2, 4]  cops u+1 u+6
+     dists [2, 4]  cops u+6 u-1
+     dists [2, 5]  cops u+1 v+6
+     dists [2, 5]  cops u-1 v+6
+--- GP(16,4): 2 cops win? False
+  robber u0: safe cop pairs 406/528; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 394/528; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 v+8
+     dists [2, 2]  cops u-1 v+8
+     dists [2, 3]  cops u+1 u+8
+     dists [2, 3]  cops u+2 v+8
+     dists [2, 3]  cops u+8 u-1
+     dists [2, 3]  cops u-2 v+8
+     dists [2, 3]  cops v+1 v+8
+     dists [2, 3]  cops v+8 v-1
+     dists [3, 3]  cops u+2 u+8
+     dists [3, 3]  cops u+8 u-2
+     dists [3, 3]  cops u+8 v+1
+     dists [3, 3]  cops u+8 v-1
+--- GP(15,5): 2 cops win? False
+  robber u0: safe cop pairs 351/465; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 339/465; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 u+5
+     dists [2, 2]  cops u+1 u-5
+     dists [2, 2]  cops u+5 u-1
+     dists [2, 2]  cops u-5 u-1
+     dists [2, 3]  cops u+2 u+5
+     dists [2, 3]  cops u+2 u-5
+     dists [2, 3]  cops u+5 u-2
+     dists [2, 3]  cops u+5 v+1
+     dists [2, 3]  cops u+5 v-1
+     dists [2, 3]  cops u-5 u-2
+     dists [2, 3]  cops u-5 v+1
+     dists [2, 3]  cops u-5 v-1
+--- GP(20,5): 2 cops win? False
+  robber u0: safe cop pairs 666/820; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 654/820; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 v+10
+     dists [2, 2]  cops u-1 v+10
+     dists [2, 3]  cops u+1 u+10
+     dists [2, 3]  cops u+10 u-1
+     dists [2, 3]  cops u+2 v+10
+     dists [2, 3]  cops u-2 v+10
+     dists [2, 3]  cops v+1 v+10
+     dists [2, 3]  cops v+10 v-1
+     dists [3, 3]  cops u+10 u-2
+     dists [3, 3]  cops u+10 v+1
+     dists [3, 3]  cops u+10 v-1
+     dists [3, 3]  cops u+2 u+10
+--- GP(18,6): 2 cops win? False
+  robber u0: safe cop pairs 528/666; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 516/666; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 u+6
+     dists [2, 2]  cops u+1 u-6
+     dists [2, 2]  cops u+6 u-1
+     dists [2, 2]  cops u-6 u-1
+     dists [2, 3]  cops u+2 u+6
+     dists [2, 3]  cops u+2 u-6
+     dists [2, 3]  cops u+6 u-2
+     dists [2, 3]  cops u+6 v+1
+     dists [2, 3]  cops u+6 v-1
+     dists [2, 3]  cops u-6 u-2
+     dists [2, 3]  cops u-6 v+1
+     dists [2, 3]  cops u-6 v-1
+--- GP(24,6): 2 cops win? False
+  robber u0: safe cop pairs 990/1176; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 978/1176; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 v+12
+     dists [2, 2]  cops u-1 v+12
+     dists [2, 3]  cops u+1 u+12
+     dists [2, 3]  cops u+12 u-1
+     dists [2, 3]  cops u+2 v+12
+     dists [2, 3]  cops u-2 v+12
+     dists [2, 3]  cops v+1 v+12
+     dists [2, 3]  cops v+12 v-1
+     dists [3, 3]  cops u+12 u-2
+     dists [3, 3]  cops u+12 v+1
+     dists [3, 3]  cops u+12 v-1
+     dists [3, 3]  cops u+2 u+12
+--- GP(21,7): 2 cops win? False
+  robber u0: safe cop pairs 741/903; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 729/903; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 u+7
+     dists [2, 2]  cops u+1 u-7
+     dists [2, 2]  cops u+7 u-1
+     dists [2, 2]  cops u-7 u-1
+     dists [2, 3]  cops u+2 u+7
+     dists [2, 3]  cops u+2 u-7
+     dists [2, 3]  cops u+7 u-2
+     dists [2, 3]  cops u+7 v+1
+     dists [2, 3]  cops u+7 v-1
+     dists [2, 3]  cops u-7 u-2
+     dists [2, 3]  cops u-7 v+1
+     dists [2, 3]  cops u-7 v-1
+--- GP(28,7): 2 cops win? False
+  robber u0: safe cop pairs 1378/1596; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 1366/1596; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 v+14
+     dists [2, 2]  cops u-1 v+14
+     dists [2, 3]  cops u+1 u+14
+     dists [2, 3]  cops u+14 u-1
+     dists [2, 3]  cops u+2 v+14
+     dists [2, 3]  cops u-2 v+14
+     dists [2, 3]  cops v+1 v+14
+     dists [2, 3]  cops v+14 v-1
+     dists [3, 3]  cops u+14 u-2
+     dists [3, 3]  cops u+14 v+1
+     dists [3, 3]  cops u+14 v-1
+     dists [3, 3]  cops u+2 u+14
+--- GP(24,8): 2 cops win? False
+  robber u0: safe cop pairs 990/1176; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 978/1176; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 u+8
+     dists [2, 2]  cops u+1 u-8
+     dists [2, 2]  cops u+8 u-1
+     dists [2, 2]  cops u-8 u-1
+     dists [2, 3]  cops u+2 u+8
+     dists [2, 3]  cops u+2 u-8
+     dists [2, 3]  cops u+8 u-2
+     dists [2, 3]  cops u+8 v+1
+     dists [2, 3]  cops u+8 v-1
+     dists [2, 3]  cops u-8 u-2
+     dists [2, 3]  cops u-8 v+1
+     dists [2, 3]  cops u-8 v-1
+--- GP(32,8): 2 cops win? False
+  robber u0: safe cop pairs 1830/2080; non-adjacent but cop-win pairs: 0
+  robber v0: safe cop pairs 1818/2080; non-adjacent but cop-win pairs: 12
+     dists [2, 2]  cops u+1 v+16
+     dists [2, 2]  cops u-1 v+16
+     dists [2, 3]  cops u+1 u+16
+     dists [2, 3]  cops u+16 u-1
+     dists [2, 3]  cops u+2 v+16
+     dists [2, 3]  cops u-2 v+16
+     dists [2, 3]  cops v+1 v+16
+     dists [2, 3]  cops v+16 v-1
+     dists [3, 3]  cops u+16 u-2
+     dists [3, 3]  cops u+16 v+1
+     dists [3, 3]  cops u+16 v-1
+     dists [3, 3]  cops u+2 u+16

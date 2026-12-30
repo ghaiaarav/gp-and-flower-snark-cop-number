@@ -1,0 +1,31 @@
+J_5   free (3 cops)                          cops win: True  capture within 2 cop moves; 60 optimal starts, e.g. ['b0', 'c2', 'd3']; 12 patterns
+J_5   cop1 b, cop2 cd, cop3 free             cops win: True  capture within 7 cop moves; 300 optimal starts, e.g. ['b0', 'c0', 'a0']; 60 patterns
+J_5   cop1 b, cop2 cd, cop3 cd               cops win: False
+J_5   cop1 b, cop2 cd, cop3 ab               cops win: False
+J_5   cop1 b, cop2 b, cop3 free              cops win: False
+J_5   cop1 cd, cop2 cd, cop3 free            cops win: False
+
+J_7   free (3 cops)                          cops win: True  capture within 3 cop moves; 252 optimal starts, e.g. ['a0', 'b3', 'c4']; 24 patterns
+J_7   cop1 b, cop2 cd, cop3 free             cops win: True  capture within 12 cop moves; 196 optimal starts, e.g. ['b0', 'c0', 'c0']; 21 patterns
+J_7   cop1 b, cop2 cd, cop3 cd               cops win: False
+J_7   cop1 b, cop2 cd, cop3 ab               cops win: False
+J_7   cop1 b, cop2 b, cop3 free              cops win: False
+J_7   cop1 cd, cop2 cd, cop3 free            cops win: False
+
+J_9   free (3 cops)                          cops win: True  capture within 4 cop moves; 756 optimal starts, e.g. ['a0', 'b3', 'c6']; 60 patterns
+J_9   cop1 b, cop2 cd, cop3 free             cops win: True  capture within 15 cop moves; 162 optimal starts, e.g. ['b0', 'c0', 'd0']; 9 patterns
+J_9   cop1 b, cop2 cd, cop3 cd               cops win: False
+J_9   cop1 b, cop2 cd, cop3 ab               cops win: False
+J_9   cop1 b, cop2 b, cop3 free              cops win: False
+J_9   cop1 cd, cop2 cd, cop3 free            cops win: False
+
+J_11  free (3 cops)                          cops win: True  capture within 5 cop moves; 1980 optimal starts, e.g. ['a0', 'c3', 'd7']; 144 patterns
+J_11  cop1 b, cop2 cd, cop3 free             cops win: True  capture within 24 cop moves; 968 optimal starts, e.g. ['b0', 'c0', 'a0']; 88 patterns
+J_11  cop1 b, cop2 cd, cop3 cd               cops win: False
+J_11  cop1 b, cop2 cd, cop3 ab               cops win: False
+J_11  cop1 b, cop2 b, cop3 free              cops win: False
+J_11  cop1 cd, cop2 cd, cop3 free            cops win: False
+
+J_13  cop1 b, cop2 cd, cop3 free             cops win: True  capture within 28 cop moves; 1014 optimal starts, e.g. ['b0', 'c0', 'c0']; 78 patterns
+J_15  cop1 b, cop2 cd, cop3 free             cops win: True  capture within 39 cop moves; 450 optimal starts, e.g. ['b0', 'c0', 'd0']; 15 patterns
+J_17  cop1 b, cop2 cd, cop3 free             cops win: True  capture within 44 cop moves; 578 optimal starts, e.g. ['b0', 'c0', 'd0']; 17 patterns

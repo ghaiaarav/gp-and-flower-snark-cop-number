@@ -1,0 +1,17 @@
+validation: C5 c=2, Petersen c=3  OK
+J_9: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 4 cop moves  [1s]
+J_11: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 5 cop moves  [6s]
+J_13: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 6 cop moves  [14s]
+J_15: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 7 cop moves  [17s]
+validation: C5 c=2, Petersen c=3  OK
+J_17: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 8 cop moves  [25s]
+J_19: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 8 cop moves  [36s]
+J_21: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 9 cop moves  [50s]
+validation: C5 c=2, Petersen c=3  OK
+J_23: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 10 cop moves  [128s]
+validation: C5 c=2, Petersen c=3  OK
+J_25: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 11 cop moves  [204s]
+validation: C5 c=2, Petersen c=3  OK
+J_27: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 11 cop moves  [290s]
+validation: C5 c=2, Petersen c=3  OK
+J_29: isomorphic to cops_fast.flower: True; girth 6; 2 cops win: False; 3 cops win: True; 3-cop capture time: 13 cop moves  [374s]

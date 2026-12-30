@@ -1,0 +1,11 @@
+validation Petersen: c=3 (expected 3)
+validation C5: c=2 (expected 2)
+validation dodecahedron: c=3 (expected 3)
+validation K4: c=1 (expected 1)
+J_3 (12 vertices, girth 3): 2 cops win? True; 3 cops win? True
+J_5 (20 vertices, girth 5): 2 cops win? False; 3 cops win? True
+J_7 (28 vertices, girth 6): 2 cops win? False; 3 cops win? True
+J_9 (36 vertices, girth 6): 2 cops win? False; 3 cops win? True
+J_11 (44 vertices, girth 6): 2 cops win? False; 3 cops win? True
+J_13 (52 vertices, girth 6): 2 cops win? False; 3 cops win? True
+J_15 (60 vertices, girth 6): 2 cops win? False; 3 cops win? True

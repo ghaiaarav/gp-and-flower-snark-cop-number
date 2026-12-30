@@ -1,0 +1,22 @@
+GP(12,4) certificate: robber on v_i is in danger iff the two cops sit at these offsets from i (20 unordered pairs; robber on u_i: only the adjacency rule):
+   {u+1, u+4}
+   {u+1, u+5}
+   {u+1, u+6}
+   {u+1, u-4}
+   {u+1, u-5}
+   {u+1, v+6}
+   {u+2, u+4}
+   {u+2, u-4}
+   {u+4, u-1}
+   {u+4, u-2}
+   {u+4, v+1}
+   {u+4, v-1}
+   {u+5, u-1}
+   {u+6, u-1}
+   {u-1, u-4}
+   {u-1, u-5}
+   {u-1, v+6}
+   {u-2, u-4}
+   {u-4, v+1}
+   {u-4, v-1}
+closure: True   placement: True
